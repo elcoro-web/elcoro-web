@@ -1,5 +1,58 @@
 [
  {
+  "id": "dave-keuning-the-killers-derrame-cerebral",
+  "date": "2026-11-28",
+  "hora": "14:55",
+  "sec": "noticias",
+  "tag": "Momento",
+  "min": 2,
+  "title": "Dave Keuning, guitarrista de The Killers, cuenta que sufrió un derrame",
+  "titleEn": "The Killers' Dave Keuning reveals he survived a major stroke",
+  "dek": "Lo contó en Instagram el día de Acción de Gracias: un coágulo le cortó el riego a medio cerebro y los médicos le dieron un 40 % de probabilidad de sobrevivir.",
+  "brief": [
+   "Dave Keuning, guitarrista fundador de The Killers, contó en Instagram que sufrió un derrame cerebral grave dos semanas antes.",
+   "Un coágulo bloqueó el riego del lado derecho del cerebro y los médicos le dieron un 40 % de probabilidad de sobrevivir.",
+   "Tras una cirugía de urgencia, asegura que habla, se mueve y toca la guitarra como antes."
+  ],
+  "en": "The Killers guitarist Dave Keuning, 50, revealed in a Thanksgiving Instagram post that he survived a major stroke two weeks earlier. A blood clot cut off blood flow to the right side of his brain, and doctors gave him a 40% chance of survival. After emergency surgery, he says he can walk, talk and play guitar as before.",
+  "body": "<p>Dave Keuning, guitarrista fundador de The Killers, contó el jueves 26 de noviembre en Instagram que sufrió un derrame cerebral grave dos semanas antes. Tiene 50 años y, según escribió, por algún milagro está bien.</p><p>Keuning explicó que un coágulo le cortó el riego sanguíneo a todo el lado derecho del cerebro. Llegó al hospital sin saber que era un derrame: no veía de un ojo y había perdido movilidad en el lado izquierdo del cuerpo. Lo operaron de urgencia, y los médicos le dieron un 40 % de probabilidad de sobrevivir y le advirtieron que podía quedar con secuelas.</p><h2>Cómo está ahora</h2><p>El guitarrista contó que hoy usa las manos y los pies y habla como antes. También dijo que vuelve a tocar la guitarra igual que siempre, y que fue lo primero que comprobó al despertar de la cirugía. Escribió que se siente “más cerca que nunca” de sus compañeros de banda.</p><p>Hasta ahora, la banda no ha publicado un comunicado propio ni ha anunciado cambios en sus fechas.</p><h2>Contexto: quién es Dave Keuning</h2><p>Keuning toca la guitarra en The Killers desde el principio, a comienzos de los 2000 en Las Vegas, y está en el primer disco, <em>Hot Fuss</em> (2004), el de “Mr. Brightside”. Entre 2017 y 2020 se apartó del grupo y grabó dos discos solista: <em>Prismism</em> (2019) y <em>A Mild Case of Everything</em> (2021). Volvió a aportar en <em>Pressure Machine</em>, de 2021, aunque desde entonces sus apariciones en vivo con la banda han sido esporádicas.</p><p>Para el público latino, la noticia toca de cerca: The Killers fue uno de los cabezas de cartel de Pa'l Norte 2026 en Monterrey (<a href=\"#pal-norte-2027-cartel-travis-scott-post-malone-charli-xcx\" style=\"text-decoration:underline\">así quedó el cartel de 2027</a>) y tiene fechas en Sudamérica para marzo.</p><h2>Qué sigue</h2><p>La próxima presentación grande de The Killers es el 27 de enero de 2027 en el MGM Grand Garden Arena de Las Vegas. En marzo la banda tiene 9 conciertos en Sudamérica, 3 en cada país: Argentina, Chile y Brasil, con paradas en Buenos Aires, Santiago y São Paulo. Keuning no ha dicho si estará en esas fechas.</p>",
+  "src": [
+   [
+    "Instagram — Dave Keuning (@keuning), mensaje de Acción de Gracias",
+    "https://www.instagram.com/keuning/p/DgN0XhOEiUc/"
+   ],
+   [
+    "Fox News — The Killers guitarist Dave Keuning went blind in one eye during life-threatening stroke",
+    "https://www.foxnews.com/entertainment/killers-guitarist-dave-keuning-went-blind-one-eye-during-life-threatening-stroke"
+   ],
+   [
+    "TheJournal.ie — The Killers' Dave Keuning reveals near-fatal stroke",
+    "https://www.thejournal.ie/dave-keuning-7241470-Nov2026/"
+   ],
+   [
+    "MusicRadar — Killers guitarist Dave Keuning reveals he had a major stroke",
+    "https://www.musicradar.com/artists/guitarists/killers-guitarist-dave-keuning-reveals-he-had-a-major-stroke-in-october"
+   ],
+   [
+    "The Needle Drop — The Killers' Dave Keuning reveals major stroke in Thanksgiving post",
+    "https://theneedledrop.com/news/killers-dave-keuning-reveals-major-stroke-thanksgiving-post/"
+   ]
+  ],
+  "cov": {
+   "f": "40 %",
+   "bg": "#0a0a0a",
+   "fg": "#ffd400",
+   "c": "Probabilidad que le dieron",
+   "e": "Dave Keuning"
+  },
+  "minuto": [
+   "Dave Keuning, de The Killers, contó que sobrevivió a un derrame cerebral grave.",
+   "The Killers' Dave Keuning says he survived a major stroke."
+  ],
+  "peso": 2,
+  "propia": false
+ },
+ {
   "id": "fuerza-regida-rancho-humilde-fallo-siete-anos",
   "date": "2026-11-28",
   "hora": "12:50",
