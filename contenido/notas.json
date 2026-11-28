@@ -1,5 +1,66 @@
 [
  {
+  "id": "pedro-sampaio-show-medio-tiempo-final-libertadores-2026",
+  "date": "2026-11-28",
+  "hora": "18:40",
+  "sec": "noticias",
+  "tag": "Momento",
+  "min": 2,
+  "title": "Pedro Sampaio da el primer show de medio tiempo en una final de Libertadores",
+  "titleEn": "Pedro Sampaio plays the first-ever halftime show at a Copa Libertadores final",
+  "dek": "El DJ brasileño tocó 7 minutos en el Estadio Centenario de Montevideo, con Felipe Melo y Mauro Boselli en la coreografía de “Cavalinho”.",
+  "brief": [
+   "Pedro Sampaio hizo el primer show musical de medio tiempo en la historia de la final de la Copa Libertadores.",
+   "Fue este 28 de noviembre en el Estadio Centenario de Montevideo, en la final entre Palmeiras y Estudiantes.",
+   "Los exjugadores Felipe Melo y Mauro Boselli bailaron con él “Cavalinho”; Palmeiras ganó 1-0."
+  ],
+  "en": "Brazilian DJ and singer Pedro Sampaio played the first musical halftime show in the history of the Copa Libertadores final on Nov. 28 at Montevideo's Estadio Centenario. The seven-minute set, staged off the pitch, included “Jetski” and closed with “Cavalinho,” danced by former players Felipe Melo and Mauro Boselli. Palmeiras beat Estudiantes 1-0 for its fourth title.",
+  "body": "<p>El DJ y cantante brasileño Pedro Sampaio dio este sábado 28 de noviembre el primer show musical de medio tiempo en la historia de la final de la Copa Libertadores. Tocó en el Estadio Centenario de Montevideo, en el descanso del partido entre Palmeiras y Estudiantes de La Plata.</p><p>La Confederación Sudamericana de Fútbol (Conmebol) confirmó el show la semana pasada. Según El Comercio de Perú, es la primera vez que la final tiene un espectáculo así desde que el torneo nació en 1960.</p><h2>Qué tocó y quién subió con él</h2><p>El show duró 7 minutos y se montó fuera de la cancha, para no dañar el césped ni pasarse de los 15 minutos del entretiempo. Sampaio abrió con una mezcla de ritmos brasileños y argentinos, en guiño a los dos finalistas.</p><p>En el repertorio estuvo “Jetski”, y el cierre fue “Cavalinho”. Para esa canción subieron, de traje, dos figuras de los equipos: Felipe Melo, campeón de la Libertadores con Palmeiras en 2020 y 2021, y Mauro Boselli, ídolo de Estudiantes. Los dos se sumaron al “trencito” de la coreografía.</p><ul class=\"list\"><li><span>Fecha</span><span>28 nov 2026</span></li><li><span>Estadio</span><span>Centenario, Montevideo</span></li><li><span>Duración</span><span>7 minutos</span></li><li><span>Cierre</span><span>“Cavalinho”</span></li><li><span>Invitados</span><span>Felipe Melo y Mauro Boselli</span></li></ul><h2>Por qué importa</h2><p>El fútbol sudamericano copia una fórmula que en Estados Unidos ya es un evento musical en sí mismo. La NFL la usa en el Super Bowl y ahora también en sus partidos especiales, como el de la víspera de Acción de Gracias, donde <a href=\"#u2-medio-tiempo-nfl-dolly-parton-torn-setlist\" style=\"text-decoration:underline\">U2 cantó “Torn” con la voz de Dolly Parton</a>.</p><p>Sampaio llegó con experiencia en ese formato: en septiembre compartió con Ricky Martin el medio tiempo del partido de la NFL que se jugó en el Maracaná.</p><h2>Qué sigue</h2><p>En la cancha, Palmeiras ganó 1-0 con gol de Ramón Sosa al minuto 52 y sumó su cuarta Libertadores, la tercera con Abel Ferreira como técnico. La Conmebol no ha dicho si el show de medio tiempo se repetirá en la final de 2027.</p>",
+  "src": [
+   [
+    "El Comercio (Ecuador) — ¿Quién es Pedro Sampaio, el DJ que irrumpió en la final de la Libertadores?",
+    "https://www.elcomercio.com/deportes/futbol/pedro-sampaio-show-final-copa-libertadores/"
+   ],
+   [
+    "365Scores — Quién fue el artista del show de medio tiempo de la Libertadores",
+    "https://www.365scores.com/es/news/quien-fue-artista-final-libertadores/"
+   ],
+   [
+    "TMC — Felipe Melo dança “Cavalinho” em show de Pedro Sampaio na Libertadores",
+    "https://tmc.com.br/esporte/felipe-melo-danca-cavalinho-show-pedro-sampaio-libertadores/"
+   ],
+   [
+    "Sou Mais Pop — Pedro Sampaio faz história com show no intervalo da final da Libertadores",
+    "https://soumaispop.com.br/2026/11/28/pedro-sampaio-faz-historia-com-show-no-intervalo-da-final-da-libertadores/"
+   ],
+   [
+    "El Comercio (Perú) — Por primera vez la final tendrá show musical en el entretiempo",
+    "https://elcomercio.pe/deporte-total/futbol-mundial/final-copa-libertadores-2026-por-primera-vez-la-final-tendra-show-musical-en-el-entretiempo-estudiantes-de-la-plata-vs-palmeiras-noticia/"
+   ],
+   [
+    "Observador — Palmeiras conquista Libertadores pela quarta vez",
+    "https://observador.pt/2026/11/28/a-eterna-historia-de-gloria-de-abel-tambem-e-feita-dos-que-vivem-o-extraordinario-palmeiras-conquista-libertadores-pela-quarta-vez/"
+   ],
+   [
+    "365Scores — Palmeiras bate Estudiantes e é tetracampeão da Libertadores",
+    "https://www.365scores.com/pt-br/news/magazine/palmeiras-campeao-libertadores-2026/"
+   ]
+  ],
+  "cov": {
+   "f": "7",
+   "bg": "#0a0a0a",
+   "fg": "#ffd400",
+   "c": "Minutos de show en la final",
+   "e": "Pedro Sampaio"
+  },
+  "minuto": [
+   "Pedro Sampaio dio el primer show de medio tiempo en una final de la Copa Libertadores.",
+   "Pedro Sampaio played the first-ever halftime show at a Copa Libertadores final."
+  ],
+  "peso": 2,
+  "propia": false
+ },
+ {
   "id": "dave-keuning-the-killers-derrame-cerebral",
   "date": "2026-11-28",
   "hora": "14:55",
