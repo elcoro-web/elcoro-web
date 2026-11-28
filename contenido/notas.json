@@ -1,5 +1,55 @@
 [
  {
+  "id": "fuerza-regida-rancho-humilde-fallo-siete-anos",
+  "date": "2026-11-28",
+  "hora": "12:50",
+  "sec": "industria",
+  "tag": "Industria",
+  "min": 2,
+  "title": "Fuerza Regida gana a Rancho Humilde la regla de los 7 años en California",
+  "titleEn": "Fuerza Regida wins seven-year-rule ruling against Rancho Humilde",
+  "dek": "Un juez federal resolvió que el sello no puede exigir sus servicios tras el 9 de marzo de 2026. El grupo saca Pisteando Con La Regida Vol. 4 el 3 de diciembre.",
+  "brief": [
+   "Un juez federal resolvió que Rancho Humilde ya no puede hacer cumplir su contrato de servicios personales con Fuerza Regida más allá del 9 de marzo de 2026.",
+   "La demanda por incumplimiento de contrato sigue abierta y el sello puede apelar.",
+   "Un día después, el grupo anunció Pisteando Con La Regida Vol. 4 para el 3 de diciembre."
+  ],
+  "en": "A federal judge ruled Nov. 25 that Rancho Humilde can no longer enforce its personal-services contract with Fuerza Regida's four members beyond March 9, 2026, under California's seven-year rule, Billboard reported. The breach-of-contract claims are still pending, and the band has announced a new live album, Pisteando Con La Regida Vol. 4, for Dec. 3.",
+  "body": "<p>Un juez federal resolvió el miércoles 25 de noviembre que Rancho Humilde no puede hacer cumplir su contrato de servicios personales con los cuatro integrantes de Fuerza Regida más allá del 9 de marzo de 2026. Billboard obtuvo el fallo, que se apoya en la ley de California que limita esos contratos a siete años.</p><p>Al día siguiente, el vocalista Jesús Ortiz Paz (JOP) anunció en Instagram <em>Pisteando Con La Regida Vol. 4</em>, nueva entrega de la serie de discos en vivo del grupo, para el 3 de diciembre. En la publicación escribió que ya es libre y que por fin le quitaron el pie del cuello al tigre.</p><h2>¿Qué decidió el juez?</h2><p>Según Billboard, el juez dio la razón al grupo en la pregunta de los siete años, recogida en la sección 2855 del código laboral de California. Kenneth D. Freundlich, abogado de Fuerza Regida, explicó que el plazo cuenta desde los acuerdos de febrero de 2018 y que los contratos nuevos firmados después no reiniciaron el reloj. En su comunicado afirmó que los músicos quedan libres de grabar y tocar “en sus propios términos”.</p><p>El fallo no cierra el caso. El propio juez anotó que Rancho Humilde puede apelar, y las reclamaciones por incumplimiento de contrato siguen sin resolverse, como también recordó Telemundo. El abogado del sello no respondió a la consulta de Billboard.</p><h2>Contexto: de dónde viene la pelea</h2><p>Rancho Humilde, sello de regional mexicano con sede en California, demandó al grupo en 2025 por supuestos incumplimientos de su contrato de grabación. Fuerza Regida respondió con una contrademanda en la que acusa al sello de intentar “sabotear” su éxito.</p><p>La disputa corre en paralelo al mejor año del grupo: ganó 8 premios en los Billboard Latin Music Awards del 22 de octubre y acaba de anunciar 9 fechas de su gira por Centroamérica y Sudamérica, que contamos en <a href=\"#fuerza-regida-dream-tour-2027-centroamerica-sudamerica\" style=\"text-decoration:underline\">esta nota</a>.</p><blockquote>La regla de los siete años es una de las pocas salidas que la ley de California da a un artista atado a un contrato largo.</blockquote><h2>Por qué importa a otros artistas</h2><p>El argumento que ganó es que firmar contratos nuevos con el mismo sello no reinicia el plazo. Para los grupos que renegocian varias veces con su disquera, ese punto pesa más que el caso de Fuerza Regida en sí.</p><h2>Qué sigue</h2><p><em>Pisteando Con La Regida Vol. 4</em> sale el 3 de diciembre. Un representante del grupo dijo que la distribuidora aún no está definida y que habrá más detalles la próxima semana. Falta saber si Rancho Humilde apela.</p>",
+  "src": [
+   [
+    "Billboard (vía Yahoo) — Fuerza Regida Announces ‘Pisteando Con La Regida Vol. 4’ After Partial Legal Victory Against Rancho Humilde",
+    "https://www.yahoo.com/entertainment/music/new-albums/articles/fuerza-regida-announces-pisteando-con-233937695.html"
+   ],
+   [
+    "Telemundo — JOP de Fuerza Regida queda libre de Rancho Humilde bajo la regla de los 7 años",
+    "https://www.telemundo.com/shows/al-rojo-vivo/famosos/video/jop-de-fuerza-regida-queda-libre-de-rancho-humilde-bajo-la-regla-de-los-7-anos-tmvo13249084"
+   ]
+  ],
+  "cov": {
+   "f": "7",
+   "bg": "#0a0a0a",
+   "fg": "#ffd400",
+   "c": "Años de contrato, como máximo",
+   "e": "Fuerza Regida"
+  },
+  "minuto": [
+   "Un juez libera a Fuerza Regida del contrato de servicios con Rancho Humilde; el caso sigue.",
+   "A judge frees Fuerza Regida from Rancho Humilde's services contract; the case continues."
+  ],
+  "peso": 2,
+  "propia": false,
+  "ediciones": [
+   {
+    "iso": "2026-11-28T12:33:40-05:00",
+    "tipo": "estilo",
+    "campos": [
+     "dek"
+    ]
+   }
+  ]
+ },
+ {
   "id": "distrokid-tunecore-cd-baby-precios-distribuir-musica",
   "date": "2026-11-28",
   "hora": "10:55",
