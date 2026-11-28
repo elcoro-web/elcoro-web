@@ -1004,5 +1004,11 @@
   "programada": "2026-11-28T18:00:00-05:00",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8183189&openWithPostUuid=8103434445652905098",
   "registrada": "2026-11-28 11:53"
+ },
+ {
+  "id": "alejandra-guzman-suspende-concierto-arena-cdmx-cadera",
+  "cancelada": true,
+  "motivo": "restricción",
+  "registrada": "2026-11-28 12:51"
  }
 ]
