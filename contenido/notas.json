@@ -1,5 +1,53 @@
 [
  {
+  "id": "silvio-rodriguez-80-anos-orden-jose-marti",
+  "date": "2026-11-29",
+  "hora": "14:45",
+  "sec": "noticias",
+  "tag": "Momento",
+  "min": 3,
+  "title": "Silvio Rodríguez recibe la Orden José Martí al cumplir 80 años",
+  "titleEn": "Silvio Rodríguez receives Cuba's Order of José Martí as he turns 80",
+  "dek": "Miguel Díaz-Canel le entregó el sábado la máxima distinción del Estado cubano. El trovador la dedicó a la trova y cumple 80 años este domingo.",
+  "brief": [
+   "Silvio Rodríguez recibió la Orden José Martí, la máxima distinción del Estado cubano, el sábado 28 de noviembre en La Habana.",
+   "Se la entregó el presidente Miguel Díaz-Canel en el Palacio de la Revolución, un día antes de que el trovador cumpliera 80 años.",
+   "Rodríguez aceptó el reconocimiento en nombre de la trova cubana y repasó a los músicos que lo formaron."
+  ],
+  "en": "Cuban singer-songwriter Silvio Rodríguez received the Order of José Martí, Cuba's highest state honor, from President Miguel Díaz-Canel on Saturday in Havana, a day before turning 80. The co-founder of the Nueva Trova movement, author of “Ojalá” and “Unicornio,” said he accepted it on behalf of Cuban trova.",
+  "body": "<p>Silvio Rodríguez recibió el sábado 28 de noviembre la Orden José Martí, la máxima distinción que concede el Estado cubano. Se la entregó el presidente Miguel Díaz-Canel en el Palacio de la Revolución, en La Habana, en vísperas de los 80 años que el trovador cumple este domingo 29 de noviembre.</p><p>La orden se otorgó por el Decreto Presidencial 1329, del 24 de noviembre, que destaca su aporte a la cultura cubana, según OnCuba. Díaz-Canel la llamó en X “una Orden a la altura de su martiana obra”, reportó la agencia EFE.</p><h2>Un discurso para la trova</h2><p>Rodríguez dijo que aceptaba el reconocimiento “en nombre de la trova cubana” y que se sentía abrumado. Contó que su abuelo materno, el tabaquero Félix Domínguez, aseguraba haber conocido a Martí en Tampa, y que en 1967 cobró dos pesos por cantar en Radio Rebelde: por eso, explicó, prefiere llamarse trovador antes que cantautor.</p><p>En su repaso nombró a figuras de varias generaciones, de Sindo Garay y María Teresa Vera a Pablo Milanés, Noel Nicola y Sara González. También mencionó a músicos que, a su juicio, merecen honores similares, como Leo Brouwer.</p><h2>Contexto: medio siglo de canciones</h2><p>Nacido el 29 de noviembre de 1946 en San Antonio de los Baños, Rodríguez participó en 1968 en el concierto que dio origen a la Nueva Trova, junto a Milanés, Nicola, Vicente Feliú y Pedro Luis Ferrer, entre otros. También fue fundador del Grupo de Experimentación Sonora del ICAIC.</p><p>EFE le atribuye más de 500 canciones y una veintena de discos. Entre las más conocidas están “Ojalá”, “Unicornio” y “La maza”, versionadas por artistas de toda Iberoamérica.</p><ul class=\"list\"><li><span>1946</span><span>Nace en San Antonio de los Baños</span></li><li><span>1968</span><span>Concierto fundacional de la Nueva Trova</span></li><li><span>1997</span><span>Artista por la Paz de la UNESCO</span></li><li><span>2010</span><span>Premio ALBA</span></li><li><span>2026</span><span>Orden José Martí</span></li></ul><h2>Un artista cercano al Gobierno</h2><p>Rodríguez ha mantenido una relación cercana con las autoridades de la isla. En marzo de este año recibió un fusil AKM en un acto con Díaz-Canel, dos días después de pedirlo en su blog ante una posible agresión de Estados Unidos, según EFE.</p><h2>Qué sigue</h2><p>Esta semana otras instituciones cubanas le entregaron distinciones nacionales, y un grupo de músicos le dedicó un concierto de homenaje. No se ha anunciado música nueva ni una gira por su cumpleaños.</p>",
+  "src": [
+   [
+    "OnCuba — Silvio Rodríguez recibe la Orden José Martí en vísperas de sus 80 años",
+    "https://oncubanews.com/cultura/silvio-rodriguez-recibe-la-orden-jose-marti-en-visperas-de-sus-80-anos/"
+   ],
+   [
+    "EFE vía Diario Libre — Silvio Rodríguez recibe la máxima distinción de Cuba al cumplir 80 años",
+    "https://www.diariolibre.com/revista/musica/2026/11/29/silvio-rodriguez-recibe-la-orden-jose-marti-en-su-cumpleanos/3734793"
+   ],
+   [
+    "EFE vía El Heraldo — Silvio Rodríguez recibe la máxima distinción de Cuba",
+    "https://www.elheraldo.co/sociedad/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-de-cuba-en-el-marco-de-su-cumpleanos-80/"
+   ],
+   [
+    "Diario Libre — Silvio Rodríguez dedica a la trova cubana la Orden José Martí",
+    "https://www.diariolibre.com/revista/musica/2026/11/29/silvio-rodriguez-y-su-dedicacion-a-la-trova-cubana/3734834"
+   ]
+  ],
+  "cov": {
+   "f": "80",
+   "bg": "#0a0a0a",
+   "fg": "#ffd400",
+   "c": "Años de trova",
+   "e": "Silvio Rodríguez"
+  },
+  "minuto": [
+   "Silvio Rodríguez recibe la Orden José Martí, la máxima distinción cubana, al cumplir 80 años.",
+   "Silvio Rodríguez gets Cuba's top honor as he turns 80."
+  ],
+  "propia": false
+ },
+ {
   "id": "paulo-londra-ed-sheeran-movistar-arena-en-vivo",
   "date": "2026-11-29",
   "hora": "13:45",
