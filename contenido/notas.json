@@ -1,5 +1,53 @@
 [
  {
+  "id": "spotify-countdown-pages-pre-save-como-crear",
+  "date": "2026-11-29",
+  "hora": "00:40",
+  "sec": "artistas",
+  "tag": "Para artistas",
+  "min": 4,
+  "title": "Countdown Pages de Spotify: cómo activar el pre-save de tu disco",
+  "titleEn": "Spotify Countdown Pages: how to set up a pre-save for your album",
+  "dek": "Spotify da una página de cuenta regresiva con pre-save gratis para álbumes y EP nuevos. Se arma en Spotify for Artists si cumples el mínimo de oyentes.",
+  "brief": [
+   "Las Countdown Pages son la página oficial de pre-save de Spotify para álbumes y EP nuevos; los sencillos y las reediciones no entran.",
+   "Se crean desde Spotify for Artists, en Música > Próximos, cuando la distribuidora ya entregó el disco.",
+   "Quien hace pre-save recibe el disco en su biblioteca y un aviso el día del estreno."
+  ],
+  "en": "Spotify's Countdown Pages let eligible artists open an official pre-save page for a new album or EP; singles, deluxe editions and reissues don't qualify. Admins and Editors build them in Spotify for Artists under Music > Upcoming once the distributor has delivered the release, adding countdown videos, merch and a tracklist preview. Spotify says pages published at least seven days before release get nearly twice as many pre-saves.",
+  "body": "<p class=\"lede\">Una Countdown Page es la página de cuenta regresiva que Spotify le da a un álbum o EP antes del estreno: el fan ve la lista de canciones, videos y merch, y puede hacer pre-save. Se arma gratis desde Spotify for Artists, sin enlaces de terceros.</p><p>Estos pasos salen de la ayuda oficial de Spotify for Artists, de su página de Countdown Pages, de la guía para distribuidoras y de dos anuncios de la empresa (julio de 2024 y mayo de 2025). Necesitas tener tu perfil reclamado: si aún no lo hiciste, sigue nuestra guía para <a href=\"#spotify-for-artists-reclamar-perfil-acceso\" style=\"text-decoration:underline\">reclamar tu perfil en Spotify for Artists</a>.</p><h2>1. Revisa que tu disco califica</h2><p>Solo valen álbumes y EP nuevos y originales. Los sencillos no tienen Countdown Page, y tampoco las ediciones deluxe, de aniversario, remasterizadas o recopilatorios, aunque sumen canciones. Si el disco tiene varios artistas principales, solo el primero que aparece puede crear la página.</p><h2>2. Comprueba tus oyentes activos</h2><p>La ayuda de Spotify pide al menos 3.000 oyentes activos mensuales, un dato distinto de los oyentes mensuales: lo ves en Audiencia > Segmentos. Los anuncios de la empresa hablan de 5.000 oyentes activos en los últimos 28 días, y ese es el mínimo para aparecer en el centro de próximos estrenos y en la lista semanal. Si estás cerca de la cifra, revisa la ayuda antes de planear la campaña.</p><h2>3. Entrega el disco con tiempo a tu distribuidora</h2><p>La opción aparece cuando tu sello o distribuidora envía los datos del lanzamiento a Spotify por el canal estándar (DDEX). Según la ayuda, el botón para crear la página se activa dentro de las 72 horas siguientes. Si subes el disco a última hora, no queda margen para la cuenta regresiva.</p><h2>4. Crea la página en Spotify for Artists</h2><p>Con rol de Admin o Editor, entra a artists.spotify.com, abre Música y luego Próximos (Upcoming). Elige el lanzamiento y pulsa Get started. Puedes editar la página en cualquier momento antes del estreno.</p><h2>5. Agrega videos y merch</h2><p>La página muestra la lista de canciones y admite videos de cuenta regresiva, que se ven en la app móvil en más de 70 países y regiones. También puedes etiquetar tu merch. En 2024, Spotify informó que, en un estudio con más de 500 artistas, los que subieron clips sacaron en promedio el doble de pre-saves.</p><h2>6. Publícala al menos 7 días antes</h2><p>Spotify afirma que las páginas publicadas una semana o más antes del estreno logran casi el doble de pre-saves. Otro dato suyo: más del 80 % de los pre-saves llega en la semana del anuncio y en la previa al lanzamiento. Anuncia el disco y abre la página el mismo día.</p><h2>7. Ponla como Artist Pick y mide</h2><p>La ayuda recomienda fijar la Countdown Page como Artist Pick en tu perfil. La página también sale en Buscar, en Inicio y en el centro de próximos estrenos. Los pre-saves se ven en Próximos > View Analytics; después del estreno, Spotify muestra qué porcentaje de esos fans escuchó el disco en sus primeros 7 días.</p><h2>Por qué vale la pena</h2><p>El día del estreno, Spotify agrega el disco a la biblioteca de quien hizo pre-save y le manda una notificación. La ayuda calcula que cerca del 60 % de esas personas lo escucha en la primera semana, justo la ventana que pesa en las listas. Desde mayo de 2025, la pestaña Buscar tiene un centro de próximos estrenos con un top 10 global de las páginas con más pre-saves, que se renueva cada día.</p><blockquote>Un pre-save convierte el anuncio en una cita: el disco llega solo a la biblioteca del fan el día del estreno.</blockquote><h2>Qué sigue</h2><p>Cada miércoles, Spotify publica en redes las 10 Countdown Pages con más pre-saves, y los artistas que entran reciben una tarjeta para compartir. Mientras llega el estreno, prepara también el video en bucle de cada canción: te lo explicamos en <a href=\"#spotify-canvas-como-subir-video-requisitos\" style=\"text-decoration:underline\">cómo subir un Spotify Canvas</a>.</p><p class=\"mono g\">Guía basada en la ayuda oficial de Spotify for Artists y en anuncios de Spotify, enlazados en Fuentes. Los requisitos pueden cambiar.</p>",
+  "src": [
+   [
+    "Spotify for Artists — Getting started with Countdown Pages on Spotify",
+    "https://support.spotify.com/us/artists/article/countdown-pages/"
+   ],
+   [
+    "Spotify for Artists — Countdown Pages",
+    "https://artists.spotify.com/countdown-pages"
+   ],
+   [
+    "Spotify Newsroom — Artists Can Now Start Countdown Pages To Promote Their Upcoming Albums",
+    "https://newsroom.spotify.com/2024-07-24/countdown-pages-album-presaves/"
+   ],
+   [
+    "Spotify Newsroom — Meet the Upcoming Releases Hub",
+    "https://newsroom.spotify.com/2025-05-21/upcoming-releases-hub-countdown-pages-charts-discovery/"
+   ],
+   [
+    "Spotify Provider Support — Welcome to Countdown Pages",
+    "https://providersupport.spotify.com/article/welcome-to-countdown-pages"
+   ]
+  ],
+  "cov": {
+   "f": "7",
+   "bg": "#1d3ea0",
+   "fg": "#ffd400",
+   "c": "Días antes para abrir el pre-save",
+   "e": "Countdown Pages"
+  },
+  "propia": true
+ },
+ {
   "id": "pedro-sampaio-show-medio-tiempo-final-libertadores-2026",
   "date": "2026-11-28",
   "hora": "18:40",
