@@ -1,5 +1,45 @@
 [
  {
+  "id": "katseye-pospone-concierto-palacio-de-los-deportes-boletos",
+  "date": "2026-11-29",
+  "hora": "08:40",
+  "sec": "noticias",
+  "tag": "Momento",
+  "min": 2,
+  "title": "KATSEYE pospone su segundo concierto en el Palacio de los Deportes",
+  "titleEn": "Katseye postpones its second Mexico City show due to illness",
+  "dek": "El show del 28 de noviembre en la Ciudad de México se movió por la salud de una integrante. Aún no hay fecha nueva y los boletos siguen valiendo.",
+  "brief": [
+   "KATSEYE pospuso su concierto del sábado 28 de noviembre en el Palacio de los Deportes por la salud de una de sus integrantes.",
+   "OCESA pidió a los fans no ir al recinto; los boletos valdrán para la nueva fecha, que todavía no se anuncia.",
+   "Quien prefiera el reembolso puede pedirlo desde su cuenta de Ticketmaster."
+  ],
+  "en": "Katseye postponed its Saturday, Nov. 28 concert at Mexico City's Palacio de los Deportes, citing illness in a statement on the group's Instagram Stories. Promoter OCESA said tickets remain valid for a replacement date that has not been set, and refunds can be requested through Ticketmaster.",
+  "body": "<p>KATSEYE pospuso su concierto del sábado 28 de noviembre en el Palacio de los Deportes de la Ciudad de México, la segunda de sus dos fechas en la capital. El grupo lo anunció en las historias de su cuenta oficial de Instagram y explicó que el show se movía por enfermedad.</p><p>La promotora OCESA confirmó en sus redes que las puertas no abrirían y pidió a los asistentes no viajar al recinto. Habló de causa de fuerza mayor y de problemas de salud de una de las integrantes, sin decir cuál ni dar un diagnóstico.</p><h2>Qué pasa con los boletos</h2><ul class=\"list\"><li><span>Fecha nueva</span><span>Por anunciar</span></li><li><span>Boletos</span><span>Valen para la nueva fecha</span></li><li><span>Paquetes VIP</span><span>Conservan sus beneficios</span></li><li><span>Reembolso</span><span>Cuenta de Ticketmaster, botón Ayuda</span></li></ul><p>Según Infobae, Ticketmaster enviará un correo a cada comprador con los detalles. El comunicado del grupo pidió conservar las entradas mientras sus equipos buscan una fecha de reemplazo.</p><h2>Contexto: una gira con fechas movidas</h2><p>El concierto del viernes 27 sí se hizo. Megan Skiendiel empezó la noche sentada, con lentes oscuros, y dejó el escenario antes del final, de acuerdo con Infobae y Forbes. Daniela Avanzini, Lara Raj y Yoonchae Jeung terminaron el show como trío.</p><p>No es la primera vez en la gira Wildworld. A inicios de noviembre, el grupo canceló el mismo día su concierto en Detroit y dijo que Skiendiel se recuperaba de una conmoción cerebral. Las fechas perdidas se movieron a enero de 2027: Chicago al 6, Detroit al 8 y Minneapolis al 10.</p><p>KATSEYE, el grupo formado por HYBE y Geffen, sale de gira sin dos de sus seis integrantes. Manon Bannerman anunció una pausa en febrero, y la líder, Sophia Laforteza, otra en agosto; se espera su regreso en enero. Hace una semana, en Los Ángeles, el grupo sumó a <a href=\"#katseye-camila-cabello-gabriela-los-angeles\" style=\"text-decoration:underline\">Camila Cabello para bailar “Gabriela”</a>.</p><h2>Qué sigue</h2><p>OCESA y el grupo anunciarán la fecha nueva en sus cuentas oficiales. Es el segundo concierto que se cae en la capital este fin de semana, tras el que suspendió por una lesión <a href=\"#alejandra-guzman-suspende-concierto-arena-cdmx-cadera\" style=\"text-decoration:underline\">Alejandra Guzmán en la Arena CDMX</a>.</p>",
+  "src": [
+   [
+    "Forbes — KATSEYE Postpones Mexico City Show Due To Illness",
+    "https://www.forbes.com/sites/hannahabraham/2026/11/28/katseye-postpones-mexico-city-show-due-to-illness/"
+   ],
+   [
+    "Infobae — KATSEYE pospone su concierto en el Palacio de los Deportes",
+    "https://infobae.com/mexico/2026/11/28/katseye-pospone-su-concierto-en-el-palacio-de-los-deportes-que-pasara-con-los-boletos-y-como-solicitar-el-reembolso"
+   ]
+  ],
+  "cov": {
+   "f": "28<br>nov",
+   "bg": "#0a0a0a",
+   "fg": "#ffd400",
+   "c": "Concierto pospuesto",
+   "e": "KATSEYE"
+  },
+  "minuto": [
+   "KATSEYE pospone su segundo show en el Palacio de los Deportes; los boletos siguen valiendo.",
+   "Katseye postpones its second Mexico City show; tickets stay valid."
+  ],
+  "propia": false
+ },
+ {
   "id": "ca7riel-paco-amoroso-tigresa-del-oriente-lima-costa-21",
   "date": "2026-11-29",
   "hora": "06:50",
