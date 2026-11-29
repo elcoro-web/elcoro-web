@@ -1,5 +1,54 @@
 [
  {
+  "id": "paulo-londra-ed-sheeran-movistar-arena-en-vivo",
+  "date": "2026-11-29",
+  "hora": "13:45",
+  "sec": "noticias",
+  "tag": "Momento",
+  "min": 2,
+  "title": "Paulo Londra canta con Ed Sheeran por primera vez en Buenos Aires",
+  "titleEn": "Paulo Londra and Ed Sheeran perform together live for the first time in Buenos Aires",
+  "dek": "Sheeran apareció de sorpresa el 28 de noviembre en el Movistar Arena agotado e hicieron a dúo “Nothing On You” y “Noche de Novela”.",
+  "brief": [
+   "Ed Sheeran subió por sorpresa al show de Paulo Londra en el Movistar Arena de Buenos Aires el sábado 28 de noviembre.",
+   "Cantaron juntos una versión acústica de “Nothing On You” y “Noche de Novela”, sus dos colaboraciones.",
+   "Londra presentaba en vivo su nuevo disco, entre CIELOS, en un concierto de 38 canciones."
+  ],
+  "en": "Ed Sheeran made a surprise appearance at Paulo Londra's sold-out Movistar Arena show in Buenos Aires on Nov. 28. The pair performed an acoustic “Nothing On You” and “Noche de Novela,” their two collaborations, in what local outlets called their first time sharing a stage.",
+  "body": "<p>Ed Sheeran subió por sorpresa el sábado 28 de noviembre al concierto de Paulo Londra en el Movistar Arena de Buenos Aires, en Villa Crespo. Con la guitarra acústica de Sheeran, cantaron a dúo “Nothing On You” y “Noche de Novela”, las dos canciones que grabaron juntos.</p><p>Según La Gaceta y abcDiario, fue la primera vez que los dos compartieron un escenario en vivo. En Agenda agregó que “Noche de Novela” nunca había sonado en vivo en Argentina.</p><h2>Por qué importa</h2><p>“Nothing On You” salió en 2019 en <em>No.6 Collaborations Project</em>, el disco de colaboraciones de Sheeran, con el rapero británico Dave. Para Londra fue su primer gran paso hacia el público de habla inglesa. “Noche de Novela” llegó en 2022, en <em>Back to the Game</em>. En los años en que Londra no podía publicar música nueva por un conflicto discográfico, Sheeran lo apoyó en público, recuerdan La Gaceta y abcDiario.</p><p>Que el dúo llegara siete años después de la primera canción, y en la ciudad donde Londra despide su año, convirtió el dúo en el momento de la noche en un recinto con las localidades agotadas.</p><h2>Cómo fue el show</h2><p>Londra tocó 38 canciones en más de dos horas. Fue la primera presentación en vivo de <em>entre CIELOS</em>, su nuevo disco, del que estrenó “me asfixia LA CIUDAD”, “hIGhLIGhTS”, “angelical” y “El Salvador”. Abrió con “No Pain No Gain” y no faltaron “Adán y Eva”, “Tal Vez”, “Nena Maldición” y “Plan A”. Hubo además un bloque con banda y un espacio dedicado al básquet.</p><p>Es otra noche de invitados en la región esta semana, como la de <a href=\"#ca7riel-paco-amoroso-tigresa-del-oriente-lima-costa-21\" style=\"text-decoration:underline\">Ca7riel & Paco Amoroso con la Tigresa del Oriente en Lima</a>.</p><h2>Qué sigue</h2><p>Londra toca el 3 de diciembre en Córdoba, su ciudad natal. Después vienen una gira de verano y su regreso a Europa en 2027. Ninguno de los dos anunció, por ahora, música nueva juntos.</p>",
+  "src": [
+   [
+    "La Gaceta — Paulo Londra y Ed Sheeran cantaron juntos por primera vez en vivo",
+    "https://www.lagaceta.com.ar/nota/1164838/espectaculos/paulo-londra-ed-sheeran-cantaron-juntos-primera-vez-vivo-movistar-arena-agotado.html"
+   ],
+   [
+    "Exitoína — Presentó su nuevo álbum y cantó con Ed Sheeran: así fue el show de Paulo Londra",
+    "https://exitoina.perfil.com/noticias/musica/presento-nuevo-album-canto-ed-sheeran-asi-fue-show-paulo-londra-movistar-arena-buenos-aires.phtml"
+   ],
+   [
+    "En Agenda — Paulo Londra brilló en un Movistar Arena agotado y con Ed Sheeran de invitado",
+    "https://enagenda.com.ar/nota/35022/paulo-londra-brillo-en-un-movistar-arena-agotado-y-con-ed-sheeran-de-invitado/"
+   ],
+   [
+    "abcDiario — Ed Sheeran y Paulo Londra hicieron historia en el Movistar Arena",
+    "https://www.abcdiario.com.ar/fama/ed-sheeran-y-paulo-londra-hicieron-historia-en-el-movistar-arena-al-cantar-juntos-por-primera-vez-en-vivo/"
+   ]
+  ],
+  "cov": {
+   "f": "1ª<br>vez",
+   "bg": "#1d3ea0",
+   "fg": "#ffd400",
+   "c": "Juntos en vivo",
+   "e": "Paulo Londra"
+  },
+  "minuto": [
+   "Ed Sheeran sorprendió a Paulo Londra en Buenos Aires y cantaron juntos por primera vez.",
+   "Ed Sheeran joined Paulo Londra onstage in Buenos Aires for their first live duet."
+  ],
+  "peso": 2,
+  "propia": false
+ },
+ {
   "id": "billboard-200-como-se-cuentan-unidades-streams-2027",
   "date": "2026-11-29",
   "hora": "11:55",
