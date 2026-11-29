@@ -1,5 +1,49 @@
 [
  {
+  "id": "romeo-santos-prince-royce-estadio-cibao-2027-tercera-fecha",
+  "date": "2026-11-29",
+  "hora": "04:45",
+  "sec": "noticias",
+  "tag": "Agenda",
+  "min": 2,
+  "title": "Romeo Santos y Prince Royce suman un tercer Estadio Cibao en 2027",
+  "titleEn": "Romeo Santos and Prince Royce add a third Estadio Cibao show for Valentine's Day 2027",
+  "dek": "La nueva fecha es el 14 de febrero en Santiago, tras agotar el 12 y el 13. Será la última función de la gira Mejor tarde que nunca.",
+  "brief": [
+   "Romeo Santos y Prince Royce abrieron una tercera función en el Estadio Cibao de Santiago, en República Dominicana, para el 14 de febrero de 2027.",
+   "Las dos primeras fechas, el 12 y el 13 de febrero, se agotaron en menos de 24 horas.",
+   "Será la última función de Mejor tarde que nunca, la gira que presenta el disco que hicieron juntos."
+  ],
+  "en": "Romeo Santos and Prince Royce added a third and final show at Estadio Cibao in Santiago, Dominican Republic, on Feb. 14, 2027, after the Feb. 12 and 13 dates sold out in under 24 hours. The show closes their joint Mejor tarde que nunca tour, produced by Rimas Nation; tickets for the new date went on sale Nov. 28 through Uepa Tickets.",
+  "body": "<p>Romeo Santos y Prince Royce abrieron una tercera función de su espectáculo <em>Mejor tarde que nunca</em> en el Estadio Cibao de Santiago, en República Dominicana. Será el 14 de febrero de 2027, Día del Amor y la Amistad, y los organizadores la presentan como la tercera y última.</p><p>La fecha nueva llega después de que el 12 y el 13 de febrero se agotaran en menos de 24 horas, según el comunicado de la productora recogido por EFE y Diario Libre. Diario Libre cuenta que la primera función se vendió en unas dos horas y que la segunda se abrió por esa demanda.</p><h2>¿Cuándo y dónde se compran las boletas?</h2><p>Las entradas para el 14 de febrero salieron a la venta el sábado 28 de noviembre a las 10:00 de la mañana, en la plataforma Uepa Tickets y en la oficina de los organizadores en la avenida Núñez de Cáceres, en Santo Domingo. Los precios no se han publicado en los medios que reportaron el anuncio.</p><ul class=\"list\"><li><span>12 feb. 2027</span><span>Agotado</span></li><li><span>13 feb. 2027</span><span>Agotado</span></li><li><span>14 feb. 2027</span><span>A la venta desde el 28 nov.</span></li></ul><p>La producción está a cargo de Rimas Nation.</p><h2>Por qué importa</h2><p>Los dos son de ascendencia dominicana y eligieron su país para cerrar el proyecto que los juntó. El espectáculo mezcla canciones de la carrera de cada uno con las que grabaron juntos en <em>Better Late Than Never</em>, el disco de 2025 que este mes les dio el premio a Canción y Álbum Latino en los LOS40 Music Awards, como contó El Coro en la <a href=\"#rosalia-los40-music-awards-2026-ganadores\" style=\"text-decoration:underline\">nota sobre los ganadores</a>, con “Dardos” como canción premiada.</p><p>La gira arrancó el 1 de abril de 2026 en Milwaukee y pasó por Estados Unidos, Canadá, Europa y América Latina antes de llegar a Buenos Aires a mediados de noviembre. Según la productora, sumó más de 1,5 millones de asistentes. Tres estadios seguidos en Santiago, una ciudad fuera de la capital, dicen mucho del peso de la bachata en casa.</p><h2>Qué sigue</h2><p>Falta conocer los precios por zona y si habrá invitados. Con el 14 de febrero anunciado como última función, no hay por ahora otra fecha de la gira en el país. Para seguir la agenda de conciertos latinos de 2027, El Coro tiene también la guía de <a href=\"#shakira-guatemala-2027-estadio-cementos-progreso\" style=\"text-decoration:underline\">Shakira en Guatemala</a>.</p>",
+  "src": [
+   [
+    "Diario Libre — Romeo Santos y Prince Royce abren tercera función en Santiago",
+    "https://www.diariolibre.com/revista/musica/2026/11/27/romeo-santos-y-prince-royce-anuncian-concierto-en-santiago/3733857"
+   ],
+   [
+    "Acento (EFE) — Romeo Santos y Prince Royce anuncian tercera y última función de concierto en Santiago",
+    "https://acento.com.do/espectaculos/romeo-santos-y-prince-royce-anuncian-tercera-y-ultima-funcion-de-concierto-en-santiago-9798409.html"
+   ],
+   [
+    "Wikipedia — Mejor Tarde Que Nunca (gira)",
+    "https://en.wikipedia.org/wiki/Mejor_Tarde_Que_Nunca"
+   ]
+  ],
+  "cov": {
+   "f": "14<br>feb",
+   "bg": "#0a0a0a",
+   "fg": "#ffd400",
+   "c": "Tercera fecha en el Estadio Cibao",
+   "e": "Romeo Santos y Prince Royce"
+  },
+  "minuto": [
+   "Romeo Santos y Prince Royce suman el 14 de febrero en el Estadio Cibao: tercera y última fecha.",
+   "Romeo Santos and Prince Royce add a final Feb. 14 show at Estadio Cibao."
+  ],
+  "propia": false
+ },
+ {
   "id": "aleks-syntek-dani-flow-flow-fest-2026-duele-el-amor",
   "date": "2026-11-29",
   "hora": "03:55",
