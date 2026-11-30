@@ -1,5 +1,46 @@
 [
  {
+  "id": "yandel-estadio-gnp-2027-sinfonico-fecha-boletos",
+  "date": "2026-11-30",
+  "hora": "09:40",
+  "sec": "noticias",
+  "tag": "Momento",
+  "min": 2,
+  "title": "Yandel anuncia Yandel Sinfónico en el Estadio GNP el 30 de enero",
+  "titleEn": "Yandel announces a symphonic show at Mexico City's Estadio GNP Seguros",
+  "dek": "El puertorriqueño lo confirmó en su show del Flow Fest 2026: será el 30 de enero de 2027. Aún no hay fecha de preventa ni precios de los boletos.",
+  "brief": [
+   "Yandel anunció que llevará Yandel Sinfónico al Estadio GNP Seguros de Ciudad de México el 30 de enero de 2027.",
+   "Lo confirmó el domingo 29 de noviembre, durante su presentación en el segundo día del Flow Fest 2026.",
+   "La preventa, los precios y las zonas todavía no se han anunciado."
+  ],
+  "en": "Yandel will bring his reggaeton-with-orchestra show, Yandel Sinfónico, to Mexico City's Estadio GNP Seguros on Jan. 30, 2027. The Puerto Rican artist revealed the date during his Sunday set at Flow Fest 2026, where Latin Mafia joined him onstage. Presale dates and ticket prices have not been announced.",
+  "body": "<p>Yandel volverá a Ciudad de México el 30 de enero de 2027 con Yandel Sinfónico, su espectáculo de reguetón con orquesta, en el Estadio GNP Seguros. Lo anunció el domingo 29 de noviembre en el Autódromo Hermanos Rodríguez, durante su presentación en el segundo día del Flow Fest 2026.</p><p>Es el salto de escala de un proyecto que nació como disco: <em>Yandel Sinfónico</em> salió en 2025 con 29 canciones y luego se convirtió en espectáculo en vivo, con violines, chelos y vientos detrás de los clásicos del reguetón.</p><h2>Qué cantó en el Flow Fest</h2><p>En el Autódromo, Yandel mostró una parte de ese formato. Infobae y Estrella Digital coinciden en tres temas del repertorio: “Como Antes”, “Teléfono” y “Moviendo Caderas”. El invitado de la noche fue Latin Mafia, que subió a cantar con él “Cómo Es Que Se Hace”.</p><p>La presencia del trío mexicano no es menor: Latin Mafia viene de ganar en los <a href=\"#premios-rolling-stone-espanol-2026-ganadores-latin-mafia\" style=\"text-decoration:underline\">Premios Rolling Stone en Español 2026</a>, y el cruce une a una figura de la primera generación del reguetón con una de las bandas jóvenes premiadas este año en México.</p><h2>Por qué importa</h2><p>Yandel, nacido en Cayey, Puerto Rico, en 1977, armó con Wisin uno de los dúos más exitosos del género desde finales de los noventa. Su carrera solista arrancó en 2003 con <em>Quién Contra Mí</em> y siguió con éxitos como “Encantadora” y “Yandel 150”, con Feid.</p><p>Llevar una orquesta a un estadio es una apuesta distinta a la de un festival: el público va solo por él y por el formato sinfónico. El Estadio GNP Seguros ya tiene otras citas grandes anunciadas para 2027, como el concierto de <a href=\"#mon-laferte-estadio-gnp-2027-fecha-preventa-boletos\" style=\"text-decoration:underline\">Mon Laferte en mayo</a>.</p><h2>Qué sigue: boletos y preventa</h2><p>Hasta ahora solo están confirmados la fecha y el lugar. No se han anunciado la preventa, los precios, las zonas ni el nombre de la orquesta que lo acompañará. Esos datos deben salir por los canales oficiales del artista y de la boletera; El Coro actualizará esta nota cuando se publiquen.</p>",
+  "src": [
+   [
+    "Infobae — Yandel sorprendió en el Flow Fest 2026 y anunció concierto en el Estadio GNP de la CDMX",
+    "https://www.infobae.com/mexico/2026/11/30/yandel-sorprendio-en-el-flow-fest-2026-y-anuncio-concierto-en-el-estadio-gnp-de-la-cdmx-fecha-y-lo-que-se-sabe/"
+   ],
+   [
+    "Estrella Digital — Yandel: show sinfónico en Flow Fest y concierto CDMX 2027",
+    "https://estrelladigital.com.mx/espectaculos/yandel-flow-fest-concierto-cdmx/"
+   ]
+  ],
+  "cov": {
+   "f": "30<br>ENE",
+   "bg": "#1d3ea0",
+   "fg": "#ffd400",
+   "c": "Estadio GNP Seguros",
+   "e": "Yandel"
+  },
+  "minuto": [
+   "Yandel lleva su show sinfónico al Estadio GNP de CDMX el 30 de enero de 2027.",
+   "Yandel brings his symphonic show to Mexico City's Estadio GNP on Jan. 30, 2027."
+  ],
+  "peso": 2,
+  "propia": false
+ },
+ {
   "id": "agapornis-melina-brizuela-vuelve-cantante",
   "date": "2026-11-30",
   "hora": "07:50",
