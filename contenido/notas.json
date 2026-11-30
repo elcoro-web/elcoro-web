@@ -1,5 +1,49 @@
 [
  {
+  "id": "agapornis-melina-brizuela-vuelve-cantante",
+  "date": "2026-11-30",
+  "hora": "07:50",
+  "sec": "noticias",
+  "tag": "Momento",
+  "min": 2,
+  "title": "Melina Brizuela vuelve a Agapornis tras la salida de Dana Cabrera",
+  "titleEn": "Melina Brizuela returns to Argentine cumbia pop band Agapornis",
+  "dek": "La banda platense de cumbia pop lo anunció el domingo con un video de casting en Instagram, tres días después de avisar que se había quedado sin cantante.",
+  "brief": [
+   "Agapornis anunció el domingo 29 de noviembre que Melina Brizuela vuelve como su cantante.",
+   "Brizuela lideró la banda una década, desde 2013, y se fue en 2022.",
+   "La vuelta llega días después de que Dana Cabrera dejara el grupo para recibirse de abogada y volver a Milán."
+  ],
+  "en": "Argentine cumbia pop band Agapornis announced on Sunday that Melina Brizuela, its lead singer for a decade, is rejoining the group. The news came in a mock-casting video on Instagram, three days after the band said singer Dana Cabrera was leaving to finish her law degree and move back to Milan.",
+  "body": "<p>Melina Brizuela vuelve a ser la cantante de Agapornis. La banda de cumbia pop de La Plata lo anunció el domingo 29 de noviembre en su cuenta de Instagram, con un video que simula un casting y termina con Brizuela quitándose una máscara de pájaro.</p><p>El anuncio cierra una semana movida para el grupo. El jueves 26, Agapornis había publicado un mensaje que empezaba con “Nos quedamos sin cantante”, según Infobae, con varios shows de fin de año ya confirmados.</p><h2>Qué dijeron la banda y la cantante</h2><p>En el video pasan varios aspirantes, entre ellos Caro Domenech y Fer Otero, que actúan como candidatos rechazados. En el texto que acompañó la publicación, la banda escribió que estaba feliz de anunciar la vuelta de Brizuela después de casi cinco años separados.</p><p>Brizuela compartió el video en sus historias con la frase “Vuelve la cumbia pop”. También contó que le costó guardar el secreto y cerró con un “Que miedo me da todo, pero acá vamos”, como recogió Exitoina.</p><h2>Contexto: cinco cantantes en 15 años</h2><p>Agapornis nació en 2011 con Belén Condomí Alcorta como voz, hasta 2013. Ese año entró Brizuela, entonces conocida como Meli Lezcano, que lideró la banda durante una década. Según Infobae, se fue por estrés vocal: en el mejor momento del grupo llegaron a hacer hasta 32 shows en un mes.</p><ul class=\"list\"><li><span>Belén Condomí Alcorta</span><span>2011-2013</span></li><li><span>Melina Brizuela</span><span>2013-2022</span></li><li><span>Aldana Masset</span><span>2022-2023</span></li><li><span>Juliana Gallipoliti</span><span>2023-2025</span></li><li><span>Dana Cabrera</span><span>2025-2026</span></li><li><span>Melina Brizuela</span><span>desde nov. 2026</span></li></ul><p>Dana Cabrera, la última cantante, estuvo un año y medio en el grupo. Se va para terminar su carrera de abogada y regresar a Milán, según contaron LM Neuquén e Infobae. Juan Pérsico, integrante histórico, dijo que ella les había adelantado algo semanas antes.</p><p>Este mismo fin de semana, la cumbia de La Plata y el conurbano tuvo otra noticia: Damon Albarn tocó con <a href=\"#damon-albarn-damas-gratis-konex-pablo-lescano-gorillaz\" style=\"text-decoration:underline\">Damas Gratis en el Konex</a>.</p><h2>Qué sigue</h2><p>La banda escribió que se viene “un fin de año y un 2027 a pura cumbia”, según LM Neuquén. Tiene una agenda de shows, fiestas de fin de año y casamientos, pero todavía no publicó fechas con Brizuela ni canciones nuevas.</p>",
+  "src": [
+   [
+    "Infobae — Melina Brizuela anunció su vuelta a Agapornis",
+    "https://www.infobae.com/teleshow/2026/11/30/melina-brizuela-anuncio-su-vuelta-a-agapornis-la-vida-me-lo-fue-poniendo-en-el-camino/"
+   ],
+   [
+    "Exitoina — Melina Brizuela vuelve a Agapornis luego de cuatro años",
+    "https://exitoina.perfil.com/noticias/musica/melina-brizuela-vuelve-agapornis-cuatro-anos-tras-salida-dana-cabrera-la-vida-me-lo-fue-poniendo-en-el-camino.phtml"
+   ],
+   [
+    "LM Neuquén — El video viral con el que Agapornis confirmó el regreso de Melina Brizuela",
+    "https://www.lmneuquen.com/espectaculos/el-video-viral-el-que-agapornis-confirmo-el-regreso-su-vocalista-melina-brizuela-n1263101"
+   ]
+  ],
+  "cov": {
+   "f": "<i>Vuelve</i>",
+   "bg": "#ffd400",
+   "fg": "#0a0a0a",
+   "c": "La voz de Agapornis",
+   "e": "Melina Brizuela"
+  },
+  "minuto": [
+   "Melina Brizuela vuelve a cantar en Agapornis, cuatro años después de irse.",
+   "Melina Brizuela rejoins Agapornis as lead singer."
+  ],
+  "propia": false
+ },
+ {
   "id": "damon-albarn-damas-gratis-konex-pablo-lescano-gorillaz",
   "date": "2026-11-30",
   "hora": "04:45",
