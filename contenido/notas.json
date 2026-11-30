@@ -1,5 +1,53 @@
 [
  {
+  "id": "xuxa-argentina-2027-gira-despedida-telefe",
+  "date": "2026-11-30",
+  "hora": "10:50",
+  "sec": "noticias",
+  "tag": "Gira",
+  "min": 3,
+  "title": "Xuxa vuelve a la Argentina en 2027 para cerrar su gira de despedida",
+  "titleEn": "Xuxa will return to Argentina in 2027 to close her farewell tour",
+  "dek": "Telefe la presentó como artista exclusiva durante la final de la Libertadores. Será el cierre de El último vuelo de la nave, aún sin fecha ni sede.",
+  "brief": [
+   "Telefe anunció el sábado que Xuxa vuelve a la Argentina en 2027.",
+   "Será el cierre de su gira de despedida, El último vuelo de la nave.",
+   "Todavía no hay fecha, sede ni entradas a la venta."
+  ],
+  "en": "Argentine broadcaster Telefe announced on Saturday, during the Copa Libertadores final, that Brazilian star Xuxa will return to Argentina in 2027 as an exclusive artist of the channel. The visit is set to close her farewell tour, El último vuelo de la nave, but no date, venue or ticket details have been announced.",
+  "body": "<p>Xuxa volverá a la Argentina en 2027. Telefe lo anunció el sábado 28 de noviembre con un aviso emitido durante la final de la Copa Libertadores entre Palmeiras y Estudiantes, en el que la presenta como “artista exclusiva” del canal.</p><p>El aviso tuvo de fondo “Luna de cristal” y mostró una nave que recorre Buenos Aires hasta aterrizar en la sede de Telefe, con el texto “Xuxa Argentina 2027”. El canal acompañó el video con una frase corta en sus redes: “Xuxa vuelve a la Argentina”. No dio fecha, sede ni precio de las entradas.</p><h2>Por qué importa: el cierre de El último vuelo de la nave</h2><p>La visita sería el final de <em>El último vuelo de la nave</em>, la gira de despedida que Xuxa empezó en julio de 2026 en São Paulo. En 2024, la cantante y presentadora brasileña contó que quería llevarla a 10 o 12 ciudades de Brasil y terminarla en Argentina.</p><p>En febrero publicó en Instagram imágenes de su show de 1991 en el estadio de Vélez Sarsfield, con un mensaje para sus fans: “Luego estaré en mi Argentina, que yo amo”. Ese mismo año Telefe estrenó <em>El show de Xuxa</em>, el programa infantil con el que se hizo conocida en el país antes de pasar a Canal 13.</p><p>La respuesta fue inmediata: en sus primeras horas, la publicación de Telefe superó los 75.000 “me gusta”, según Infobae, con mensajes de figuras como Natalia Oreiro y Jimena Barón.</p><h2>Las fechas que le quedan en Brasil</h2><p>La gira ya pasó por São Paulo, Curitiba y Belo Horizonte. Estas son las fechas publicadas en Brasil antes de la parada argentina:</p><ul class=\"list\"><li><span>20 dic 2026</span><span>Maracanã, Río de Janeiro</span></li><li><span>27 feb 2027</span><span>São Paulo</span></li><li><span>Agosto 2027</span><span>Fortaleza y Recife</span></li><li><span>13 nov 2027</span><span>Río de Janeiro</span></li></ul><p class=\"mono g\">Fechas publicadas por La Capital y La Nación.</p><h2>Contexto: el anuncio en la final</h2><p>Telefe eligió la misma final en la que Pedro Sampaio dio el primer show de medio tiempo en la historia de la Libertadores, como contamos en <a href=\"#pedro-sampaio-show-medio-tiempo-final-libertadores-2026\" style=\"text-decoration:underline\">esta nota</a>. Con Estudiantes de La Plata en la cancha, el partido tenía a buena parte del público argentino frente al televisor.</p><h2>Qué sigue</h2><p>El Zonda y La Nación ubican a la productora Fénix Entertainment detrás del regreso. Ni el canal ni la productora han confirmado la fecha, la ciudad ni el formato del show. Hasta que lo anuncien no hay entradas oficiales a la venta, así que conviene desconfiar de cualquier reventa. La próxima parada de la gira es el Maracanã, el 20 de diciembre.</p>",
+  "src": [
+   [
+    "Infobae — Xuxa regresa a la Argentina a 35 años de su recordado show",
+    "https://www.infobae.com/teleshow/2026/11/30/xuxa-regresa-a-la-argentina-a-35-anos-de-su-recordado-show-asi-fue-el-anuncio-mas-esperado-y-la-euforia-de-sus-fans/"
+   ],
+   [
+    "El Zonda — Xuxa fue anunciada para 2027 en Argentina por un canal de TV",
+    "https://www.diarioelzondasj.com.ar/espectaculos/xuxa-fue-anunciada-para-2027-en-argentina-por-un-canal-de-tv"
+   ],
+   [
+    "La Capital — Xuxa vendrá a la Argentina con su show de despedida",
+    "https://www.lacapital.com.ar/zoom/xuxa-vendra-la-argentina-su-show-despedida-finales-2027-n10294712.html"
+   ],
+   [
+    "La Nación (vía Yahoo) — Xuxa traerá a la Argentina su show de despedida",
+    "https://es-us.vida-estilo.yahoo.com/xuxa-traer%C3%A1-argentina-show-despedida-231748313.html"
+   ]
+  ],
+  "cov": {
+   "f": "2027",
+   "bg": "#ffd400",
+   "fg": "#0a0a0a",
+   "c": "Vuelve a la Argentina",
+   "e": "Xuxa"
+  },
+  "minuto": [
+   "Xuxa vuelve a la Argentina en 2027 para cerrar su gira de despedida.",
+   "Xuxa returns to Argentina in 2027 to close her farewell tour."
+  ],
+  "propia": false
+ },
+ {
   "id": "yandel-estadio-gnp-2027-sinfonico-fecha-boletos",
   "date": "2026-11-30",
   "hora": "09:40",
